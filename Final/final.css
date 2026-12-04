@@ -1,9 +1,18 @@
-H1 {color: blue;
+.heading {
+    color: blue;
+font-weight: bold;
+font-size: 30px;
+display: flex;
+justify-content: space-around;
 }
 
 .link { 
-    background-color: darkblue;
+font-family: Verdana; 
+    background-color: cornflowerblue;
     color: white;
-    
-
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    border: 3px solid black;
+border-radius: 10px;
 }
