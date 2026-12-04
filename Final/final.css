@@ -1,28 +1,40 @@
+
+
 .heading {
-    color: blue;
+    color:darkblue;
+    background-color: lightblue;
 font-weight: bold;
 font-family: Verdana;
+border: 4px;
+border-color: black;
 font-size: 25px;
 display: flex;
 justify-content: space-around;
+justify-content: center;
+align-content: center;
+align-items: center;
+align-content: space-around;
 }
 
 .link { 
 font-family: Verdana; 
-    background-color: cornflowerblue;
+font-weight: bold;
+    background-color: lightblue;
    text-shadow: 2px, 3px;
-    color: white;
+    color: black;
     display: flex;
     flex-wrap: nowrap;
     justify-content: space-around;
     border: 3px solid black;
 border-radius: 10px;
+border-spacing: 50px;
 }
 
 .H2 {
     font-family: Verdana;
     display: flex;
     justify-content: space-around;
+    color: darkblue;
 }
 
 p {
@@ -33,4 +45,10 @@ p {
 
 li{
     font-family: Verdana;
+}
+
+
+
+hr {
+    color: darkblue;
 }
