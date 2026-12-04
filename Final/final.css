@@ -1,7 +1,8 @@
 .heading {
     color: blue;
 font-weight: bold;
-font-size: 30px;
+font-family: Verdana;
+font-size: 25px;
 display: flex;
 justify-content: space-around;
 }
@@ -9,10 +10,27 @@ justify-content: space-around;
 .link { 
 font-family: Verdana; 
     background-color: cornflowerblue;
+   text-shadow: 2px, 3px;
     color: white;
     display: flex;
     flex-wrap: nowrap;
     justify-content: space-around;
     border: 3px solid black;
 border-radius: 10px;
+}
+
+.H2 {
+    font-family: Verdana;
+    display: flex;
+    justify-content: space-around;
+}
+
+p {
+    font-family: Verdana;
+    display: flex;
+    flex-flow: row wrap;
+}
+
+li{
+    font-family: Verdana;
 }
