@@ -27,7 +27,7 @@ font-family: Verdana;
     display: flex;
     align-items: center;
     justify-content: space-around;
-    padding: 18px;
+    padding: 13px;
     border: 3px solid #17365d;
 border-radius: 10px;
 border-spacing: 50px;
@@ -51,6 +51,10 @@ padding: 10px 15px;
 }
 
 ol {
+    font-family: Verdana, sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #35495a;
     background-color: white;
     margin: 30px auto;
     padding: 30px 50px;
