@@ -92,3 +92,10 @@ hr {
     border-top: 2px solid #b6cbd9;
     /*color: darkblue;*/
 }
+
+.game {
+    display: flex;
+    justify-content: center;
+justify-content: space-around;
+align-content: center;
+}

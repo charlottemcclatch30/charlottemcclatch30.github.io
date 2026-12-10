@@ -19,8 +19,7 @@ let Ystep3 = 95;
 let BarWidth = 80;
 let BarHeight = 20;
 
-let circleX = 300;
-let circleY = 0;
+let player;
 
 let GameOver = false;
 let Won = false;
@@ -112,10 +111,8 @@ function draw() {
       rectX3 = 0.75;
     }
 
-    stroke("blue");
-    fill("blue");
-    circle(circleX, circleY, 25);
-    //circleY = circleY + 1;
+   player.display();
+player.move();
 
     if (circleY > 599) {
       circleY = 5;
