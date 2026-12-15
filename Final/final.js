@@ -17,7 +17,8 @@
 }
 
 function setup() {
-  createCanvas(676, 500);
+  let canvas = createCanvas(676, 500);
+  canvas.parent(select('.game'));
   cloud = new Cloud(random(40, 636), random(20, 80));
 }
 

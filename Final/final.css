@@ -14,33 +14,33 @@ body {
     padding: 35px;
     font-size: 22px;
     border-bottom: 5px solid  #2c78a0;
-display: flex;
-justify-content: space-around;
-justify-content: center;
-align-items: center;
-align-content: space-around;
+    display: flex;
+    justify-content: space-around;
+    justify-content: center;
+    align-items: center;
+    align-content: space-around;
 }
 
 .link { 
-font-family: Verdana; 
+    font-family: Verdana; 
     background-color: #17365d;
     display: flex;
     align-items: center;
     justify-content: space-around;
     padding: 13px;
     border: 3px solid #17365d;
-border-radius: 10px;
-border-spacing: 50px;
+    border-radius: 10px;
+    border-spacing: 50px;
 }
 
 .link a {
-color: white;
-text-decoration: none;
-font-weight: bold;
-font-size: 16;
-border: 2px solid white;
-border-radius: 8px;
-padding: 10px 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16;
+    border: 2px solid white;
+    border-radius: 8px;
+    padding: 10px 15px;
 }
 
 .link a:hover{
@@ -50,7 +50,7 @@ padding: 10px 15px;
     border-color: #2c78a0;
 }
 
-ol {
+ul, ol {
     font-family: Verdana, sans-serif;
     font-size: 15px;
     line-height: 1.8;
@@ -62,14 +62,14 @@ ol {
     border: 1px solid #d3dce5;
     border-radius: 6px;
 }
+
 .H2 {
     font-family: Verdana, sans-serif;
     color: #174a70;
     margin-top: 15px;
     display: flex;
-    justify-content: space-around;
+    justify-content: center;
     align-items: center;
-    align-content: space-around;
 }
 
 p {
@@ -93,9 +93,50 @@ hr {
     /*color: darkblue;*/
 }
 
+.img {
+    display: flex;
+    justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin: 30px 0;
+}
+
+.img img {
+    width: 676px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
 .game {
     display: flex;
     justify-content: center;
-justify-content: space-around;
-align-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 60vh;
+    margin: 20px 0;
+}
+
+.box {
+    background-color: white;
+    margin: 30px auto;
+    padding: 30px 50px;
+    max-width: 900px;
+    border: 1px solid #d3dce5;
+    border-radius: 6px;
+}
+
+.box ul,
+.box ol {
+    background-color: transparent;
+    border: none;
+    margin: 0;
+    padding: 0;
+    max-width: none;
+}
+
+.credit {
+    font-family: Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
 }
