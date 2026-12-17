@@ -69,7 +69,6 @@ function draw() {
     return;
 
   case "playing":
-    // Your regular gameplay goes here
     break;
 }
   
