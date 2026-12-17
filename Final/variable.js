@@ -1,17 +1,24 @@
+let pages = ["history.html", "index.html", "game.html"];
+
 let input;
 let output;
 let button;
 let textValue = "";
 let submitted = false;
 
+
+
 function setup() {
-  createCanvas(400, 300);
+  let canvas = createCanvas(400, 300);
+canvas.parent("quiz");
 
   input = createInput('');
-input.position(80, 20);
-input.size(150);
+  input.parent("quiz");
+  input.position(87, 20);
+  input.size(150);
+  input.style("position", "absolute");
 
-input.elt.addEventListener("keydown", function(event) {
+  input.elt.addEventListener("keydown", function(event) {
   if (event.key === "Enter") {
     submit();
   }
@@ -19,12 +26,16 @@ input.elt.addEventListener("keydown", function(event) {
   
 
   output = createInput('');
-  output.position(60, 120);
+  output.parent("quiz");
+  output.position(87, 60);
   output.size(250);
+  output.style("position", "absolute");
  
   
   button = createButton('Submit');
-  button.position(input.x + input.width + 10, 20);
+  button.parent("quiz");
+  button.position(257, 20);
+  button.style("position", "absolute");
   button.mousePressed(submit);
  
 }
@@ -39,15 +50,15 @@ function submit() {
 
 
 function draw() {
-  background(250);
+  background("white");
 
   textSize(14);
 
-  text("How much water do you think CA uses every year?", 40, 70);
-  text("Write your guess above and see how far off you are.", 40, 90);
+  text("How much water do you think CA uses every year?", 40, 160);
+  text("Write your guess above and see how far off you are.", 40, 177);
 
    if (submitted === true) {
-  text("The real answer is over 13 million gallons.", 68, 210);
+  text("The real answer is over 13 million gallons.", 68, 220);
   
 }
 }

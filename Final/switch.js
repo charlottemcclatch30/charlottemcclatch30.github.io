@@ -30,7 +30,6 @@ document.addEventListener("keydown", function(event) {
       currentIndex = pages.length - 1;
     }
   }
-
   else {
     return;
   }

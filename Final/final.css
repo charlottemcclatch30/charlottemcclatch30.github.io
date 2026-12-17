@@ -140,3 +140,20 @@ hr {
     display: flex;
     justify-content: center;
 }
+
+canvas {
+    display: block;
+    margin: 40px auto;
+}
+
+body {
+    padding-bottom: 100px;
+}
+
+#quiz {
+    position: relative;
+    margin: 40px auto;
+    width: 450px;
+    text-align: center;
+
+}
