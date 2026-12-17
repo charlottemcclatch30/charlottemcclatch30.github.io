@@ -1,4 +1,4 @@
-let pages = ["history.html", "index.html", "game.html"];
+
 
 let input;
 let output;
