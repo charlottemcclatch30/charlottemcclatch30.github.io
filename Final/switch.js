@@ -2,6 +2,8 @@ let pages = ["history.html", "index.html", "game.html"];
 
 document.addEventListener("keydown", function(event) {
 
+  console.log("Key pressed:", event.key);
+
   if (event.target.tagName === "INPUT" ||
       event.target.tagName === "TEXTAREA") {
     return;
