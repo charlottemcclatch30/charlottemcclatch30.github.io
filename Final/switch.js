@@ -9,6 +9,10 @@ document.addEventListener("keydown", function(event) {
 
   let currentPage = window.location.pathname.split("/").pop();
 
+  if (currentPage === "") {
+  currentPage = "index.html";
+  }
+
   let currentIndex = pages.indexOf(currentPage);
 
   if (currentIndex === -1) {
